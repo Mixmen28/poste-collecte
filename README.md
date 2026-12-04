@@ -121,4 +121,3 @@ En cas d'erreur, un message explicatif est affiché et le script retourne un cod
 
 Projet réalisé dans le cadre du BTS CIEL.
 
-Dépôt GitHub : https://github.com/Mixmen28/poste-collecte
